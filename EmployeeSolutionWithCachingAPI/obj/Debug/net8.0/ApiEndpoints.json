@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "EmployeeSolutionWithCachingAPI.Controllers.EmployeesController",
+    "Method": "GetMemory",
+    "RelativePath": "api/Employees/Memory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EmployeeSolutionWithCachingAPI.Controllers.EmployeesController",
+    "Method": "GetRedis",
+    "RelativePath": "api/Employees/Redis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
