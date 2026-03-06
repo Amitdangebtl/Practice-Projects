@@ -172,3 +172,4 @@ C:\Users\Admin\source\repos\EmployeeSolutionWithCaching\EmployeeSolutionWithCach
 C:\Users\Admin\source\repos\EmployeeSolutionWithCaching\EmployeeSolutionWithCachingAPI\obj\Debug\net8.0\EmployeeSolutionWithCachingAPI.pdb
 C:\Users\Admin\source\repos\EmployeeSolutionWithCaching\EmployeeSolutionWithCachingAPI\obj\Debug\net8.0\EmployeeSolutionWithCachingAPI.genruntimeconfig.cache
 C:\Users\Admin\source\repos\EmployeeSolutionWithCaching\EmployeeSolutionWithCachingAPI\obj\Debug\net8.0\ref\EmployeeSolutionWithCachingAPI.dll
+C:\Users\Admin\source\repos\EmployeeSolutionWithCaching\EmployeeSolutionWithCachingAPI\obj\Debug\net8.0\EmployeeSolutionWithCachingAPI.sourcelink.json

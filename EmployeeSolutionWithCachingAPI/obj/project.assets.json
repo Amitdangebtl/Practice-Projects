@@ -5295,11 +5295,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Admin\\source\\repos\\EmployeeSolutionWithCaching\\EmployeeSolutionWithCachingAPI\\EmployeeSolutionWithCachingAPI.csproj",
+      "projectUniqueName": "C:\\Users\\Admin\\Downloads\\Internship\\EmployeeSolutionWithCaching\\EmployeeSolutionWithCachingAPI\\EmployeeSolutionWithCachingAPI.csproj",
       "projectName": "EmployeeSolutionWithCachingAPI",
-      "projectPath": "C:\\Users\\Admin\\source\\repos\\EmployeeSolutionWithCaching\\EmployeeSolutionWithCachingAPI\\EmployeeSolutionWithCachingAPI.csproj",
+      "projectPath": "C:\\Users\\Admin\\Downloads\\Internship\\EmployeeSolutionWithCaching\\EmployeeSolutionWithCachingAPI\\EmployeeSolutionWithCachingAPI.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Admin\\source\\repos\\EmployeeSolutionWithCaching\\EmployeeSolutionWithCachingAPI\\obj\\",
+      "outputPath": "C:\\Users\\Admin\\Downloads\\Internship\\EmployeeSolutionWithCaching\\EmployeeSolutionWithCachingAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

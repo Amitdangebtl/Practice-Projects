@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EmployeeSolutionWithCachingAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84141ff9c71024b57595b6f9ed897959d1f8bef1")]
 [assembly: System.Reflection.AssemblyProductAttribute("EmployeeSolutionWithCachingAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EmployeeSolutionWithCachingAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
